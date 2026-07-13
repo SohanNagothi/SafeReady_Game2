@@ -1054,6 +1054,7 @@
       "conclusionType": "score_based",
       "nodes": {
         "INTRO": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664996/EP2_FINAL_MAIN_ju5gb2.jpg",
           "dialogue": [
             {
               "type": "narration",
