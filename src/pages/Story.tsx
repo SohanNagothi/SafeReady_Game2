@@ -130,7 +130,6 @@ export default function Story() {
       setSceneCompleteOverlay({ label: `Scene ${sceneIdx + 1} Complete`, rp: node.rp ?? 0 });
       setTimeout(() => {
         setSceneCompleteOverlay(null);
-        const targetScene = getScene(ep, action.target);
         const startNode = 'MAIN';
         goToNode(action.target, startNode);
       }, 1400);
