@@ -1,0 +1,1035 @@
+{
+  "disaster": "flood",
+  "episodeNumber": 1,
+  "title": "The Rising Water",
+  "structure": "legacy",
+  "characters": [
+    "Aarav",
+    "Mother",
+    "Father",
+    "Kaka",
+    "Narrator"
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "sceneTitle": "Just Another Monday",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664923/EP1_S1_MAIN_bfkuoz.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "6:45 AM. Aarav's bedroom. Rain hammering the window."
+            },
+            {
+              "type": "narration",
+              "text": "The nullah behind the colony sounds louder than usual."
+            },
+            {
+              "type": "speech",
+              "character": "Rohan (WhatsApp)",
+              "text": "Bhai school cancel hoga aaj. Too much rain. Don't come."
+            },
+            {
+              "type": "narration",
+              "text": "Downstairs, the TV news murmurs. His father left for the District Office early, at 5:30 AM."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Go back to sleep",
+              "description": "Rohan said school's cancelled.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Look out the window",
+              "description": "Check how bad the rain really is.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Go downstairs and check the news",
+              "description": "Get the full picture before deciding.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664923/EP1_S1_BAD_irxzoc.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav dozes off. At 7:20 his mother shouts that school is NOT cancelled."
+            },
+            {
+              "type": "narration",
+              "text": "He scrambles up, grabs his bag without checking it — no water bottle, no raincoat, wrong textbooks."
+            },
+            {
+              "type": "narration",
+              "text": "On the street, two inches of water already flow across the lane. He doesn't notice — he's looking at his phone."
+            },
+            {
+              "type": "consequence",
+              "text": "This choice put Aarav behind. He missed critical information and left home unprepared."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664925/EP1_S1_MEDIUM_mrhbls.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav pulls back the curtain. Water is moving across the lane — not standing. Kaka stands outside, arms crossed, calculating."
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Kaka! Is this bad?"
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "Come down."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664925/EP1_S1M_A_umwncj.jpg",
+          "sceneTitle": "Kaka's Reading",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav touches the nullah wall. A deep, continuous trembling — like something alive pushing against it."
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "That's three times normal pressure. 1969 it felt like this. 2019 also."
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "It means the nullah will decide something in the next two hours. Either it holds or it doesn't. You go to school today?"
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "My father said yes."
+            }
+          ],
+          "next": "MB"
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664924/EP1_S1M_B_zrk2bx.jpg",
+          "sceneTitle": "Back Inside",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav tells his mother what Kaka said. She's unconvinced — his father works in the emergency office and said go to school."
+            },
+            {
+              "type": "speech",
+              "character": "Mother",
+              "text": "Kaka is not the District Collector. Eat first. Then decide."
+            },
+            {
+              "type": "narration",
+              "text": "Over breakfast, the TV ticker reads: IMD ORANGE ALERT — NASHIK DISTRICT. Heavy to very heavy rainfall next 24 hours."
+            },
+            {
+              "type": "narration",
+              "text": "Mother calls Suresh — no answer. Then Meera ma'am calls."
+            },
+            {
+              "type": "narration",
+              "text": "Rejoins the main path at Scene 2, with Aarav already aware of the nullah pressure and the orange alert."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664925/EP1_S1M_C_OR_GOOD_m99nsb.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav comes downstairs to his mother watching aerial footage of the swollen, churning Godavari. Orange alert ticker running."
+            },
+            {
+              "type": "speech",
+              "character": "Mother",
+              "text": "Your father called. He said go to school normally — the alert is for villages near the river, not our area."
+            },
+            {
+              "type": "narration",
+              "text": "But behind her, the reporter stands knee-deep in water and a wall has partially collapsed. Aarav now has the full picture: alert level, his father's assessment, and the visual reality on screen."
+            }
+          ],
+          "nextScene": "S2"
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "sceneTitle": "The Call That Changes Things",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664929/EP1_S2_MAIN_rkwebd.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "7:15 AM. Kitchen. Mother packs his lunch box out of habit while the orange alert ticker runs continuously."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav's phone rings — an unknown number."
+            },
+            {
+              "type": "speech",
+              "character": "Control Room",
+              "text": "Beta — is this Suresh Sharma's son? Your father is in an emergency meeting. He asked us to relay: do not send Aarav to school today."
+            },
+            {
+              "type": "narration",
+              "text": "The line goes dead. His mother heard every word."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Ignore the call",
+              "description": "It could be fake — Dad already said school is fine.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Tell mother but verify first",
+              "description": "Check if the number is genuine before deciding.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Tell mother and call father directly",
+              "description": "Confirm the warning and communicate their status immediately.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664927/EP1_S2_BAD_bj0h37.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Could be anyone. Scam call maybe. Dad said school is fine."
+            },
+            {
+              "type": "narration",
+              "text": "He walks through rising lane water to the bus stop and boards with other students."
+            },
+            {
+              "type": "narration",
+              "text": "Three minutes later the bus stops — brown water sheets across the road, rising around the wheels. His phone is dying and the network is cutting out."
+            },
+            {
+              "type": "consequence",
+              "text": "Ignoring an official warning has consequences. Aarav is now in danger that was entirely preventable."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664929/EP1_S2_MEDIUM_yidz6d.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "It said Municipal Control Room. Let me check if the number is real."
+            },
+            {
+              "type": "narration",
+              "text": "He googles it — the number matches. His mother sits down slowly."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664930/EP1_S2M_A_duyudk.jpg",
+          "sceneTitle": "Calling Back",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Control Room",
+              "text": "Yes, we relayed that message approximately four minutes ago. Your father's instruction was to keep you home today."
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Is it — how serious is it? The flood?"
+            },
+            {
+              "type": "narration",
+              "text": "A pause that lasts a fraction too long tells Aarav more than the words did."
+            },
+            {
+              "type": "speech",
+              "character": "Control Room",
+              "text": "Please follow your father's instructions."
+            }
+          ],
+          "next": "MB"
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664931/EP1_S2M_B_int8mi.jpg",
+          "sceneTitle": "Telling Mother",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav shows his mother the call log and the matched number. She tries Suresh again — voicemail."
+            },
+            {
+              "type": "speech",
+              "character": "Mother",
+              "text": "We're staying home. Aarav confirmed the Municipal Control call. Call us when you can."
+            },
+            {
+              "type": "speech",
+              "character": "Mother",
+              "text": "So. We stay."
+            },
+            {
+              "type": "narration",
+              "text": "Rejoins the main path at Scene 3 — call verified, mother fully convinced, Suresh knows they're home."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664932/EP1_S2M_C_OR_GOOD_ligpej.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Amma — Municipal Control Room just called. Dad sent a message — keep me home."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav dials his father, leaves a clear voicemail, then screenshots the incoming number and sends it on WhatsApp with one line: 'Confirmed this was real. Staying home.'"
+            },
+            {
+              "type": "narration",
+              "text": "Clean and decisive — he's confirmed the warning and kept both parents informed in under two minutes."
+            }
+          ],
+          "nextScene": "S3"
+        }
+      }
+    },
+    {
+      "id": "S3",
+      "sceneTitle": "Orange Alert",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664934/EP1_S3_MAIN_f6xfv6.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "8:00 AM. Rain heavier now. Aarav checks the water resource portal: Godavari at Nashik gauge — 8.4 metres. Warning level 7.5. Danger level 9.0."
+            },
+            {
+              "type": "speech",
+              "character": "Mother",
+              "text": "What does that mean in real terms?"
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "The river is already over the warning mark. Danger mark is 9. We're at 8.4."
+            },
+            {
+              "type": "narration",
+              "text": "From outside, the nullah sounds louder than this morning."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Go outside to see the nullah",
+              "description": "Check it directly, just for a moment.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Call Kaka to assess it",
+              "description": "Ask him to listen and judge the risk.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Start preparing the house immediately",
+              "description": "Use the checklist — gas, water, documents, medicines.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664934/EP1_S3_BAD_t5xin8.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav wades to the nullah wall. The water inside is dark, fast, and just eight inches below the top, churning with debris."
+            },
+            {
+              "type": "narration",
+              "text": "The wall shudders. He stumbles, slips in the mud, and scrambles home just as the wall breaches fifteen metres from where he stood."
+            },
+            {
+              "type": "consequence",
+              "text": "Curiosity without caution nearly cost Aarav everything. The nullah did not need to be seen to be respected."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664936/EP1_S3_MEDIUM_iaawl7.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Kaka — the nullah. How does it sound to you?"
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "One hour. Maybe less. Until it decides."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664939/EP1_S3M_A_qb8feq.jpg",
+          "sceneTitle": "Kaka's Instructions",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "Gas cylinder — off the floor. Fill every vessel with drinking water now, before the pipes get contaminated. Documents in a ziplock bag. Go to the upper floor. Take medicines. Torch."
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Kaka — are you doing all this?"
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "Already done. I did it at 5 AM."
+            }
+          ],
+          "next": "MB"
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664938/EP1_S3M_B_wddqqh.jpg",
+          "sceneTitle": "The Kit",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav relays everything to his mother. Gas cylinder onto the table, vessels filled, documents sealed, medicines and torch moved upstairs. It takes eleven minutes."
+            },
+            {
+              "type": "narration",
+              "text": "Rejoins the main path at Scene 4 with a fully prepared kit and both of them calm, ahead of the flood."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664936/EP1_S3M__C_OR_GOOD_dnnmz4.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Amma — gas cylinder off the floor, right now. I'll fill water vessels. You get documents."
+            },
+            {
+              "type": "narration",
+              "text": "Cylinder on the table, water filled, documents sealed, medicines upstairs, torch confirmed working, both phones charging. Eight minutes. Done."
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Whatever comes through that door — we're ready."
+            }
+          ],
+          "nextScene": "S4"
+        }
+      }
+    },
+    {
+      "id": "S4",
+      "sceneTitle": "The Nullah Breaks",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664944/EP1_S4_MAIN_yyo3bi.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "9:05 AM. A deep crack, then a roar — the nullah wall has broken. Water fills the lane in a fast brown surge."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav and his mother are upstairs. Through the window: the lane has become a river. Across the lane, elderly Mrs. Gokhale sits on her terrace with a red dupatta. Kaka's boat is still tied to his gate."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Shout to Mrs. Gokhale to wade across",
+              "description": "Tell her the water isn't that deep.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Hang something bright from the window",
+              "description": "Signal their location to rescuers.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Assess, signal, and call emergency services",
+              "description": "Take stock, signal location, then call 112 — in that order.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664941/EP1_S4_BAD_lvieck.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Mrs. Gokhale! Come this way! Wade across! The water isn't that deep — you can make it!"
+            },
+            {
+              "type": "narration",
+              "text": "The 74-year-old begins lowering herself toward the water before Kaka's voice thunders from his window."
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "GOKHALE TAI — SIT DOWN. Aarav, that water is moving at three kilometres per hour. She is 74 years old. You understand what you almost did?"
+            },
+            {
+              "type": "consequence",
+              "text": "Telling an elderly person to enter floodwater could have been fatal. Rescue requires equipment, training, or a boat — not improvisation."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664942/EP1_S4_MEDIUM_m7domm.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav ties his orange sports jersey to the window latch and lets it hang outside. Across the lane, Mrs. Gokhale waves back with her red dupatta."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664945/EP1_S4M_A_ngq4yt.jpg",
+          "sceneTitle": "The Signal Spreads",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Within fifteen minutes, four households have something coloured visible from their windows — a silent, improvised signal system."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav posts in the class WhatsApp group: 'If anyone is trapped at home — hang something bright from your window. Rescue boats need to see where people are.'"
+            },
+            {
+              "type": "speech",
+              "character": "Meera ma'am (WhatsApp)",
+              "text": "Good thinking Aarav. Also call 112 and give your exact address if you haven't already."
+            }
+          ],
+          "next": "MB"
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664944/EP1_S4M_B_fiqbaz.jpg",
+          "sceneTitle": "112",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav calls 112 and gives address, headcount, floor, and his mother's mild blood pressure condition."
+            },
+            {
+              "type": "speech",
+              "character": "112 Operator",
+              "text": "Your location has been logged. An NDRF team is operating in your sector. Estimated reach — two to four hours. Stay where you are. Stay visible. Do not enter the water."
+            },
+            {
+              "type": "narration",
+              "text": "Rejoins the main path at Scene 5 — location registered, signal visible, Meera ma'am informed."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664945/EP1_S4M_C_OR_GOOD_ej82cp.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav's mother takes stock of the kit while he hangs the orange jersey and immediately calls 112. Location logged, NDRF sector confirmed."
+            },
+            {
+              "type": "narration",
+              "text": "He WhatsApps his father: 'Upstairs. Safe. Signalled window. Called 112. Address logged. Waiting.' Eleven words — everything Suresh needs to know."
+            },
+            {
+              "type": "narration",
+              "text": "He knows where everyone is. He waits — but with information, not fear."
+            }
+          ],
+          "nextScene": "S5"
+        }
+      }
+    },
+    {
+      "id": "S5",
+      "sceneTitle": "Kaka's Voice",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664948/EP1_S5_MAIN_qyfium.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "10:20 AM. A loud knock — it's Kaka Patil with his boat."
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "I've got the boat! NDRF can't enter these narrow lanes yet. I'm taking families out one by one. Leave now or wait?"
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav decide?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Leave immediately",
+              "description": "Get in the boat right now.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Ask if the route is safe first",
+              "description": "Check the current before boarding.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Ask Kaka to rescue the most vulnerable first",
+              "description": "Send him to Mrs. Gokhale while they prepare.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664946/EP1_S5_BAD_rxmtt6.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "They hurry into the boat through waist-deep water. A fresh surge slams the boat sideways; the hull crashes against a compound wall and Sunita's hands scrape against concrete."
+            },
+            {
+              "type": "narration",
+              "text": "Kaka regains control after several tense seconds. They reach the main road safely — but the journey was far more dangerous than it needed to be."
+            },
+            {
+              "type": "consequence",
+              "text": "Leaving immediately without assessing conditions increased the risk. Even experienced rescuers wait for safer opportunities whenever possible."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664949/EP1_S5_MEDIUM_xovgqa.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Kaka... how bad is the current?"
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "Better than thirty minutes ago... but still strong. I want another fifteen minutes before I take anyone."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664949/EP1_S5M_A_ahwo7o.jpg",
+          "sceneTitle": "Waiting for the Right Moment",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Kaka watches the current with his bamboo pole. The large floating debris disappears; the current is still fast but no longer unpredictable."
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "Now it's safer."
+            }
+          ],
+          "next": "MB"
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664951/EP1_S5M_B_gtttkx.jpg",
+          "sceneTitle": "A Better Plan",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "While waiting, they zip the emergency kit, recheck documents and phones, and eat glucose biscuits."
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "Good. You're ready."
+            },
+            {
+              "type": "narration",
+              "text": "The crossing is calmer. They pass Mrs. Gokhale safely waiting on her terrace — Kaka promises to come back for her next."
+            },
+            {
+              "type": "narration",
+              "text": "Rejoins the main path at Scene 6 with a safer evacuation and better preparedness."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664952/EP1_S5M_C_OR_GOOD_u8xzmw.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Kaka! Please take Mrs. Gokhale first."
+            },
+            {
+              "type": "speech",
+              "character": "Kaka",
+              "text": "I hoped you'd say that. We'll be ready when you return."
+            },
+            {
+              "type": "narration",
+              "text": "While Kaka rows to Mrs. Gokhale, Aarav rechecks the emergency bag, medicines, water, and documents, and watches the current weaken."
+            },
+            {
+              "type": "narration",
+              "text": "Eighteen minutes later, Kaka returns — Mrs. Gokhale already safe. The rescue is calm, controlled, and uneventful."
+            },
+            {
+              "type": "speech",
+              "character": "Mrs. Gokhale",
+              "text": "Sharma's boy... thank you."
+            }
+          ],
+          "nextScene": "S6"
+        }
+      }
+    },
+    {
+      "id": "S6",
+      "sceneTitle": "The Main Road",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664954/EP1_S6_MAIN_f9fuzz.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "11:45 AM. Temporary Relief Point. Volunteers hand out dry clothes and biscuits. Families keep arriving; children cry; people search for relatives."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav notices frightened families, confused elderly residents, and children sitting alone — some arrived prepared, many did not."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Rest and do nothing",
+              "description": "He's exhausted — find a quiet corner.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Search for Dad first",
+              "description": "Look for Suresh through the camp.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Volunteer immediately",
+              "description": "Offer his knowledge of the colony to the coordinator.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664954/EP1_S6_BAD_saxmkw.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav leans against a wall and closes his eyes. Nearly forty minutes pass. When he wakes, confused families are still searching for help and Mr. Bhosale still sits alone."
+            },
+            {
+              "type": "consequence",
+              "text": "Sometimes the most valuable thing you can offer isn't strength — it's local knowledge."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664956/EP1_S6_MEDIUM_nt7ykn.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Dad must be somewhere here..."
+            },
+            {
+              "type": "narration",
+              "text": "He checks every registration desk, medical tent, and rescue boat arriving — no sign of Suresh."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664956/EP1_S6M_A_j8bdoq.jpg",
+          "sceneTitle": "Looking Everywhere",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Volunteer",
+              "text": "Who are you looking for?"
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "My father. Suresh Sharma. District Emergency Office."
+            },
+            {
+              "type": "speech",
+              "character": "Volunteer",
+              "text": "He's still working in another sector. While you're waiting... could you help us identify families from Shivaji Colony?"
+            }
+          ],
+          "next": "MB"
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664958/EP1_S6M_B_lpffue.jpg",
+          "sceneTitle": "Helping While Waiting",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav takes the clipboard and begins identifying neighbours, reuniting families, and pointing volunteers toward elderly residents."
+            },
+            {
+              "type": "narration",
+              "text": "Without realising it, Aarav has become part of the relief effort while waiting for his father."
+            },
+            {
+              "type": "narration",
+              "text": "Rejoins the main path at Scene 7 — Aarav begins helping after searching for his father."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664959/EP1_S6M_C_OR_GOOD_j68fln.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Ma'am... I'm from Shivaji Colony. I know almost every family there. Can I help?"
+            },
+            {
+              "type": "narration",
+              "text": "The coordinator hands him a clipboard. Within minutes he's identifying residents, reuniting families, flagging elderly people needing medicine, and organising other teenagers into small volunteer groups."
+            },
+            {
+              "type": "speech",
+              "character": "Coordinator",
+              "text": "How old are you?"
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Fourteen."
+            },
+            {
+              "type": "speech",
+              "character": "Coordinator",
+              "text": "Good work."
+            }
+          ],
+          "nextScene": "S7"
+        }
+      }
+    },
+    {
+      "id": "S7",
+      "sceneTitle": "Father",
+      "type": "conclusion",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664960/EP1_S7_MAIN_imkrhb.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "2:30 PM. Suresh Sharma walks into the relief point — same clothes since yesterday, unshaved, muddy shoes, looking ten years older."
+            },
+            {
+              "type": "narration",
+              "text": "The reunion is quiet. His mother makes one sound; his father holds her without speaking. Then a hand on Aarav's shoulder."
+            },
+            {
+              "type": "speech",
+              "character": "Coordinator",
+              "text": "Your son has been helping us for the last three hours. He knows the colony better than our roster."
+            },
+            {
+              "type": "speech",
+              "character": "Father",
+              "text": "Walk me through it."
+            }
+          ],
+          "next": "END"
+        },
+        "END": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664960/EP1_S7_END_jxgqgr.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Evening. School shelter, second night. Aarav lies on chairs pushed together. Through the window, the sky is finally clearing — first stars visible."
+            },
+            {
+              "type": "narration",
+              "text": "His phone buzzes — a voice note from his father."
+            },
+            {
+              "type": "speech",
+              "character": "Father (voice note)",
+              "text": "Aarav. Today — what the coordinator told me, what Kaka told me about the boat and Mrs. Gokhale — that wasn't luck. You made decisions under pressure. Good ones. Sleep well. I'll see you tomorrow."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav closes his eyes. Outside — the first quiet in thirty-six hours."
+            }
+          ],
+          "episodeComplete": true,
+          "hiddenVariables": {
+            "safetyScore": {
+              "range": [
+                40,
+                100
+              ],
+              "drivenBy": [
+                "S1",
+                "S3",
+                "S4"
+              ]
+            },
+            "preparednessScore": {
+              "range": [
+                30,
+                100
+              ],
+              "drivenBy": [
+                "S3"
+              ]
+            },
+            "communityTrust": {
+              "range": [
+                20,
+                100
+              ],
+              "drivenBy": [
+                "S5",
+                "S6"
+              ]
+            },
+            "familyTrust": {
+              "range": [
+                40,
+                100
+              ],
+              "drivenBy": [
+                "S2",
+                "S7"
+              ]
+            },
+            "leadershipScore": {
+              "range": [
+                0,
+                100
+              ],
+              "drivenBy": [
+                "S6"
+              ]
+            }
+          },
+          "unlocks": "flood_episode_2"
+        }
+      }
+    }
+  ]
+}

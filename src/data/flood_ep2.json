@@ -1,0 +1,1134 @@
+{
+  "disaster": "flood",
+  "episodeNumber": 2,
+  "title": "What We Carry Back",
+  "structure": "standard",
+  "characters": [
+    "Aarav",
+    "Mother",
+    "Father",
+    "Kaka",
+    "Meera",
+    "Narrator"
+  ],
+  "scenes": [
+    {
+      "id": "S1",
+      "sceneTitle": "Day Two Morning",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664999/EP2_S1_MAIN_i4hwso.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Day 2, 6:00 AM. School building relief shelter. Aarav wakes to 200 people existing in a space built for far fewer."
+            },
+            {
+              "type": "narration",
+              "text": "His mother sits against the wall, taking inventory of things that no longer exist. The rain has stopped for the first time in 36 hours."
+            },
+            {
+              "type": "narration",
+              "text": "Meera ma'am coordinates at the front, running on decision-making alone. Aarav's phone: 14% battery. His father's last message: a voice note from last night. Status of the colony: unknown."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do first?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Check social media",
+              "description": "See what people are saying about the flood.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Charge his phone first",
+              "description": "Make sure he can communicate before anything else.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Go directly to Meera ma'am",
+              "description": "Offer specific help right away.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664996/EP2_S1_BAD_npaj6r.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav opens Instagram, then Twitter, then WhatsApp groups full of unverified claims — some photos aren't even from this city."
+            },
+            {
+              "type": "narration",
+              "text": "His anxiety spikes, and his mother's does too. A volunteer passing by says: 'Don't read the WhatsApp groups. Half of it is from 2021.'"
+            },
+            {
+              "type": "consequence",
+              "text": "Unverified information during a disaster spreads faster than water and causes almost as much damage. Aarav has drained battery, frightened his mother, and learned nothing useful."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665002/EP2_S1_MEDIUM_bljuzz.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Only fourteen percent..."
+            },
+            {
+              "type": "narration",
+              "text": "He finds a single extension board connected to a generator. A stranger quietly makes room for his charger."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665001/EP2_S1M_A_vnxgbu.jpg",
+          "sceneTitle": "Waiting and Watching",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "For nearly twenty minutes Aarav waits near the charging point, noticing a family quietly refusing food, Mr. Bhosale staring at the flooded road, restless teenagers, and Meera ma'am buried in paperwork."
+            },
+            {
+              "type": "narration",
+              "text": "The phone reaches 18%."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do now?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Keep waiting for a full charge",
+              "description": "Wait until the phone reaches 100%.",
+              "destination": "MB"
+            },
+            {
+              "title": "Offer to help Meera ma'am while it finishes",
+              "description": "Don't wait around doing nothing.",
+              "destination": "MC"
+            }
+          ]
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665006/EP2_S1M_B_arirha.jpg",
+          "sceneTitle": "A Missed Opportunity",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Nearly forty-five more minutes pass. The phone reaches 72% before the generator shuts down. By then Meera ma'am has finished the roster, volunteers have identified vulnerable families, and the teenagers have wandered off."
+            },
+            {
+              "type": "narration",
+              "text": "His father calls: water is receding faster than expected, NDRF will allow a short home assessment that afternoon. The call lasts barely two minutes."
+            },
+            {
+              "type": "consequence",
+              "text": "Aarav realises he spent nearly an hour preparing to help instead of actually helping."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MA"
+        },
+        "MC": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665006/EP2_S1M_C_tm8uc7.jpg",
+          "sceneTitle": "Helping First",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Ma'am... my phone has enough charge now. Can I help while it finishes charging later?"
+            },
+            {
+              "type": "speech",
+              "character": "Meera",
+              "text": "Actually... yes."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav fills in missing names, identifies elderly residents, and points out who might need medicines. His phone vibrates mid-task — his father, with the same update about the afternoon assessment. Aarav keeps helping without missing a beat."
+            },
+            {
+              "type": "speech",
+              "character": "Meera",
+              "text": "Thank you, Aarav."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665000/EP2_S1_GOOD_wlbwn0.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Ma'am... I know almost everyone from Shivaji Colony. I can help with the roster, identify elderly residents, and check on families who haven't eaten."
+            },
+            {
+              "type": "narration",
+              "text": "Together they rebuild the missing resident records. He convinces a grieving family to accept breakfast, checks on Mr. Bhosale, and gets restless teenagers distributing water packets."
+            },
+            {
+              "type": "narration",
+              "text": "His father's call confirms the afternoon damage assessment and a reminder not to let his mother enter the house first."
+            },
+            {
+              "type": "speech",
+              "character": "Meera",
+              "text": "You've already become one of my volunteers, haven't you?"
+            }
+          ],
+          "nextScene": "S2"
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "sceneTitle": "The Roster",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665009/EP2_S2_MAIN_ybfysa.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "7:30 AM. Continuing the roster, three urgent cases stand out: Mr. Kulkarni, a diabetic grandfather whose insulin runs out in six hours; Ramabai Tai, 71 and alone, who has lost her phone and can't recall her son's number; and the Patwardhan family, a mother of three with a four-month-old who hasn't eaten and refuses help from strangers."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do first?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Ask the class WhatsApp group about insulin",
+              "description": "See if anyone can help find it.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Tell Meera ma'am about the insulin first",
+              "description": "Report it to someone who can act.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Report all three urgent cases together",
+              "description": "Give the coordinator everything at once.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665005/EP2_S2_BAD_emzjdw.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav posts an urgent message in the class group. It explodes with suggestions, fake locations, and forwarded messages. Forty-five minutes pass — no insulin arrives, and Mr. Kulkarni's granddaughter begins crying."
+            },
+            {
+              "type": "speech",
+              "character": "Meera",
+              "text": "The NDRF medical coordinator has direct contact with emergency medical teams. They could have started arranging insulin immediately."
+            },
+            {
+              "type": "consequence",
+              "text": "The right information reached the wrong audience. In an emergency, knowing who can actually solve a problem is just as important as knowing the problem itself."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665014/EP2_S2_MEDIUM_fs9ib1.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Ma'am... Mr. Kulkarni's insulin will run out in a few hours."
+            },
+            {
+              "type": "narration",
+              "text": "Meera immediately calls the NDRF medical coordinator and an NGO medical volunteer. 'Good catch,' she says."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665007/EP2_S2_MA_wixpc8.jpg",
+          "sceneTitle": "One More Problem",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "With the insulin request in progress, Aarav walks over to Ramabai Tai, who is sitting alone near the window."
+            },
+            {
+              "type": "speech",
+              "character": "Ramabai Tai",
+              "text": "My phone was flooded... and I don't remember his number. He works at an engineering company in Pune."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Search the internet for her son yourself",
+              "description": "Try to find him without help.",
+              "destination": "MB"
+            },
+            {
+              "title": "Ask Meera ma'am to contact him through the relief network",
+              "description": "Use the system already in place.",
+              "destination": "MC"
+            }
+          ]
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665011/EP2_S2_MB_b2wk4q.jpg",
+          "sceneTitle": "Duplicating Work",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav searches online himself — too many people share the name, wrong companies, wrong cities. Nearly twenty minutes disappear."
+            },
+            {
+              "type": "speech",
+              "character": "Meera",
+              "text": "I already contacted the district coordination desk. They found him through the company's emergency records."
+            },
+            {
+              "type": "consequence",
+              "text": "Sometimes helping means using the system already in place instead of trying to solve everything yourself."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MA"
+        },
+        "MC": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665014/EP2_S2_MC_q5kxws.jpg",
+          "sceneTitle": "Working the System",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Ma'am... Ramabai Tai remembers where her son works. Can the relief team contact his company?"
+            },
+            {
+              "type": "speech",
+              "character": "Meera",
+              "text": "Exactly what we should do."
+            },
+            {
+              "type": "narration",
+              "text": "Within minutes the company confirms his identity, and Ramabai Tai's phone rings through a volunteer's mobile. At almost the same moment, the NGO volunteer arrives with Mr. Kulkarni's insulin."
+            },
+            {
+              "type": "narration",
+              "text": "Neither problem was solved by one person. Each was solved because everyone played their part."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665008/EP2_S2_GOOD_phevdt.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav goes directly to the NDRF coordinator and lists all three urgent cases clearly: Mr. Kulkarni's insulin, Ramabai Tai's workplace lead, and the Patwardhan mother needing food and a private word."
+            },
+            {
+              "type": "narration",
+              "text": "The coordinator immediately divides the work across a medical NGO, the district communication desk, and a female relief volunteer. All three cases are handled simultaneously."
+            },
+            {
+              "type": "speech",
+              "character": "Meera",
+              "text": "You've stopped bringing us problems. You're bringing us organised information."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav understands: disaster response isn't about one hero. It's about connecting the right people to the right help at the right time."
+            }
+          ],
+          "nextScene": "S3"
+        }
+      }
+    },
+    {
+      "id": "S3",
+      "sceneTitle": "Suresh Arrives",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665022/EP2_S3_MAIN_kx1mn4.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "10:20 AM. Suresh Sharma walks into the hall, unshaved, muddy, exhausted from thirty-six hours of life-and-death decisions."
+            },
+            {
+              "type": "narration",
+              "text": "His wife holds him tightly. The NDRF coordinator steps forward: 'Mr. Sharma. Your son has been running informal welfare checks. Three urgent cases resolved because of him.'"
+            },
+            {
+              "type": "speech",
+              "character": "Father",
+              "text": "Walk me through it."
+            }
+          ],
+          "choices": [
+            {
+              "title": "Downplay everything",
+              "description": "Say Meera ma'am handled most of it.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Brief him clearly, then ask a question",
+              "description": "Give a real, honest report and ask about his side.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Give a full briefing and direct coordination",
+              "description": "Connect him straight to the NDRF coordinator.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665016/EP2_S3_BAD_c6u2ii.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "I just helped a little... Meera ma'am handled most of it. I only passed some information."
+            },
+            {
+              "type": "narration",
+              "text": "Suresh nods slowly — not angry, just... incomplete. He turns to the coordinator directly and the moment is gone. Aarav remains present but not involved in his father's operational world."
+            },
+            {
+              "type": "consequence",
+              "text": "Suresh explicitly asked for clarity. Downplaying his own contribution left his father with an incomplete picture."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665020/EP2_S3_MEDIUM_eof2xw.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav gives a clear report: three urgent cases handled, who needs medical attention, who is unaccounted for, and what's still pending. No exaggeration, no minimising."
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Baba... what happened from your side?"
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665017/EP2_S3_MA_hzhtf7.jpg",
+          "sceneTitle": "Two Systems",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Suresh explains: the flood warning came at 3 AM, confirmed by the IMD upstream station; the Operations Room activated by 4 AM; NDRF deployment orders at 5 AM."
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Why was the public alert delayed?"
+            },
+            {
+              "type": "speech",
+              "character": "Father",
+              "text": "Three senior officials wanted the 7 AM confirmation reading. They didn't want panic if water levels dropped overnight."
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "And did they drop?"
+            },
+            {
+              "type": "speech",
+              "character": "Father",
+              "text": "No."
+            },
+            {
+              "type": "narration",
+              "text": "A gap becomes visible: data said 'act,' the system said 'wait.' Aarav asks if his father opposed it. 'Yes,' Suresh says. 'And I was overruled.'"
+            },
+            {
+              "type": "narration",
+              "text": "Aarav notes that Kaka already knew at 5 AM and had his boat ready."
+            },
+            {
+              "type": "speech",
+              "character": "Father",
+              "text": "The system and people are not separate, Aarav. Kaka is part of it. Just not the part it officially recognises."
+            },
+            {
+              "type": "prompt",
+              "text": "How does Aarav respond?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Emotional reaction",
+              "description": "Confront the delay directly.",
+              "destination": "MB"
+            },
+            {
+              "title": "Structured systems thinking",
+              "description": "Ask how the system could formally include local observers.",
+              "destination": "MC"
+            }
+          ]
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665020/EP2_S3_MB_hngpui.jpg",
+          "sceneTitle": "Emotional Reaction",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "That's unacceptable. People could've died because of that delay."
+            },
+            {
+              "type": "narration",
+              "text": "He stands, voice sharper. Suresh stays calm, but the conversation fractures from understanding into argument."
+            },
+            {
+              "type": "consequence",
+              "text": "Aarav loses access to the deeper operational insight because he turns the moment into conflict instead of inquiry."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MA"
+        },
+        "MC": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665023/EP2_S3_MC_ajazna.jpg",
+          "sceneTitle": "Structured Systems Thinking",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "If someone like Kaka had signals at 5 AM... is there any way the system can formally include local observers?"
+            },
+            {
+              "type": "speech",
+              "character": "Father",
+              "text": "We try. But we don't scale trust easily."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav nods slowly, understanding both sides now."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665022/EP2_S3_GOOD_em3ihg.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav gives a complete, structured briefing: shelter population and risks, medical urgencies, unresolved family tracing cases, volunteer distribution gaps, and key civilians assisting, including Kaka."
+            },
+            {
+              "type": "narration",
+              "text": "He walks Suresh directly to the NDRF coordinator and steps aside — no insertion, just connection."
+            },
+            {
+              "type": "speech",
+              "character": "Father",
+              "text": "The coordinator told me about the Patwardhan infant. How did you know to ask for a female volunteer?"
+            },
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "I watched her for a few minutes before I spoke."
+            },
+            {
+              "type": "narration",
+              "text": "Something in Suresh's assessment of Aarav shifts, permanently."
+            }
+          ],
+          "nextScene": "S4"
+        }
+      }
+    },
+    {
+      "id": "S4",
+      "sceneTitle": "Going Back",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665027/EP2_S4_MAIN_xn6kkr.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "NDRF clears Shivaji Colony for a controlled visit. The family and an NDRF escort enter their flooded home — silt-covered floors, waterline marks, displaced furniture."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do first?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Go straight to his room",
+              "description": "Check on his own belongings first.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Stay on the ground floor with mother",
+              "description": "Be present as she faces the damage.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Ask his father what he needs",
+              "description": "Offer to take on structured responsibility.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665026/EP2_S4_BAD_kylscu.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav rushes upstairs. His room is intact — relief. But downstairs, his mother silently witnesses the destroyed kitchen alone while his father begins the damage assessment by himself."
+            },
+            {
+              "type": "consequence",
+              "text": "Aarav's focus on personal safety caused emotional disconnect — he missed where he was needed most."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665032/EP2_S4_MEDIUM_q7bkef.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav follows his mother into the damaged kitchen and observes destroyed shelves, missing recipe notebooks, and mud-covered memories."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665028/EP2_S4_MA_aif0p9.jpg",
+          "sceneTitle": "Observe and Engage",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav quietly stays beside his mother, noticing destroyed kitchen records, the emotional value of objects, and structural safety differences across the house."
+            },
+            {
+              "type": "narration",
+              "text": "He becomes aware of both the human loss and the system-level damage patterns."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do next?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Passive emotional reaction",
+              "description": "Stay silent and overwhelmed.",
+              "destination": "MB"
+            },
+            {
+              "title": "Shift to supporting his father",
+              "description": "Ask what he needs and take on responsibility.",
+              "destination": "MC"
+            }
+          ]
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665031/EP2_S4_MB_yukjez.jpg",
+          "sceneTitle": "Passive Witness",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav stays silent, overwhelmed, and does not engage. His mother breaks down alone; his father enters later holding recovered items, but the emotional moment has already fractured."
+            },
+            {
+              "type": "consequence",
+              "text": "Aarav remained a witness instead of a support — missing a chance to participate in the family's recovery."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MA"
+        },
+        "MC": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665029/EP2_S4_MC_ffhcpn.jpg",
+          "sceneTitle": "Support Through Action",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Baba — what do you need from me?"
+            },
+            {
+              "type": "narration",
+              "text": "Suresh gives him structured responsibility: ground floor inventory, damage classification, safety risk notes. Aarav works through the house systematically."
+            },
+            {
+              "type": "narration",
+              "text": "When his mother reaches the kitchen, he is already beside her, recording the loss of the recipe notebooks without hesitation. Seeing it written down gives her emotional grounding."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665029/EP2_S4_GOOD_pmvm2l.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav goes directly to Suresh: 'Baba — what do you need from me?' His father gives him ground floor inventory, damage classification, and safety risk notes."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav documents damage and structural risks. When his mother reaches the kitchen, he's already beside her, recording what's lost as she watches — the acknowledgment gives her emotional grounding."
+            },
+            {
+              "type": "narration",
+              "text": "The family begins processing loss together, through action and acknowledgment."
+            }
+          ],
+          "nextScene": "S5"
+        }
+      }
+    },
+    {
+      "id": "S5",
+      "sceneTitle": "Kaka's Courtyard",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665038/EP2_S5_MAIN_cfv4tp.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "4:00 PM, Shivaji Colony lane. Aarav walks into Kaka's courtyard, where he is already sweeping silt toward the drain with practiced efficiency. A mango tree stands unaffected, already growing new leaves."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav tells Kaka his father wants formal recognition for his rescue actions. Kaka refuses."
+            },
+            {
+              "type": "prompt",
+              "text": "What does Aarav do?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Downplay Kaka's contribution",
+              "description": "Tell him it was mostly just instinct.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Accept credit on his behalf, then ask a question",
+              "description": "Tell Baba exactly what he did, and ask why he stays.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Ask Kaka to teach him what he knows",
+              "description": "Request knowledge transfer directly.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665033/EP2_S5_BAD_qnibs4.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "No no Kaka, it was mostly just instinct... anyone would've done it..."
+            },
+            {
+              "type": "narration",
+              "text": "Kaka stops sweeping and explains that clear attribution matters — good decisions must be visible so others can learn from them."
+            },
+            {
+              "type": "consequence",
+              "text": "Aarav realises he erased clarity instead of preserving truth — he misunderstood documentation as immodesty."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665035/EP2_S5_MA_h3genn.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Okay. I'll tell Baba exactly what you did. Why do you stay here even after repeated floods?"
+            },
+            {
+              "type": "narration",
+              "text": "Kaka pauses sweeping, looks at the mango tree, and begins explaining his history with the floods — what he learned over time, how his preparation evolved."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665035/EP2_S5_MA_h3genn.jpg",
+          "sceneTitle": "Transition Node",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "This is the reflection moment before Aarav decides how to respond next — a pause before deeper sub-choices form."
+            },
+            {
+              "type": "prompt",
+              "text": "How does Aarav engage?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Passive listening",
+              "description": "Listen without engaging further.",
+              "destination": "MB"
+            },
+            {
+              "title": "Structured curiosity",
+              "description": "Ask deeper questions about flood signs and patterns.",
+              "destination": "MC"
+            }
+          ]
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665041/EP2_S5_MB_rtu1ci.jpg",
+          "sceneTitle": "Passive Listening",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav listens but remains passive and disconnected. He doesn't engage further or ask deeper questions. The conversation stays one-sided."
+            },
+            {
+              "type": "consequence",
+              "text": "The moment becomes informational but not transformative — a missed opportunity to learn local system knowledge deeply."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MA",
+          "nextScene": "S6"
+        },
+        "MC": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665039/EP2_S5_MC_tqppnb.jpg",
+          "sceneTitle": "Structured Curiosity",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "What signs come before flooding increases? How do you know the water level rise pattern? What would you do differently before next monsoon?"
+            },
+            {
+              "type": "narration",
+              "text": "Kaka responds with river behaviour patterns, warning signs in animals and water colour, and informal early-warning ideas. Aarav starts recording what he learns."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665037/EP2_S5_GOOD_nqo287.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Kaka... can you teach me what you know? Not from reports. From experience."
+            },
+            {
+              "type": "narration",
+              "text": "Kaka smiles for the first time, sits down, and explains everything: how the nullah behaves before overflow, water pressure signs, animal behaviour, reading wall waterlines, safe boat anchoring, and community-based preparation systems."
+            },
+            {
+              "type": "narration",
+              "text": "This becomes a knowledge transfer moment between lived experience and the next generation of preparedness."
+            }
+          ],
+          "nextScene": "S6"
+        }
+      }
+    },
+    {
+      "id": "S6",
+      "sceneTitle": "Night Two",
+      "nodes": {
+        "MAIN": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665048/EP2_S6_MAIN_m5xmhe.jpg",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "8:30 PM, the shelter has stabilised — cots arranged, medical tents active, community kitchen serving food. Aarav sits with Sahil and other teenage boys from the colony."
+            },
+            {
+              "type": "speech",
+              "character": "Sahil",
+              "text": "Were you scared yesterday?"
+            },
+            {
+              "type": "prompt",
+              "text": "How does Aarav respond?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "False confidence",
+              "description": "Say he wasn't really scared.",
+              "type": "bad",
+              "destination": "BAD"
+            },
+            {
+              "title": "Honest but minimal",
+              "description": "Admit he was scared, briefly.",
+              "type": "medium",
+              "destination": "MEDIUM"
+            },
+            {
+              "title": "Full honesty and connection",
+              "description": "Share openly, without positioning himself as braver.",
+              "type": "good",
+              "destination": "GOOD",
+              "rp": 30
+            }
+          ]
+        },
+        "BAD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665041/EP2_S6_BAD_ynzbqg.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Not really. I kind of knew what to do."
+            },
+            {
+              "type": "narration",
+              "text": "The group reacts with silence. Sahil admits he hid under his bed for ten minutes — and now feels shame for it."
+            },
+            {
+              "type": "consequence",
+              "text": "Because Aarav framed himself as 'not scared,' honesty stopped being mutual and the group's emotional balance broke."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MAIN"
+        },
+        "MEDIUM": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665045/EP2_S6_GOOD_imlvdg.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Yes. I was scared. Especially when the nullah broke."
+            },
+            {
+              "type": "narration",
+              "text": "Sahil immediately relates and begins sharing his own experience. The group grows quieter and more open, exchanging real stories of fear, separation, and confusion during evacuation."
+            }
+          ],
+          "next": "MA"
+        },
+        "MA": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665047/EP2_S6_MA_egyatt.jpg",
+          "sceneTitle": "Deeper Sharing",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav is now part of the group rather than separate from it — the decision point for how deeply he engages next."
+            },
+            {
+              "type": "prompt",
+              "text": "How does Aarav engage with the group?"
+            }
+          ],
+          "choices": [
+            {
+              "title": "Stay slightly detached",
+              "description": "Listen but don't fully open up.",
+              "destination": "MB"
+            },
+            {
+              "title": "Ask structured, empathetic questions",
+              "description": "Draw out what everyone actually felt.",
+              "destination": "MC"
+            }
+          ]
+        },
+        "MB": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665046/EP2_S6_MB_lv5wal.jpg",
+          "sceneTitle": "Emotional Isolation",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav participates but stays slightly detached, remaining in observer mode while the boys share their fears."
+            },
+            {
+              "type": "consequence",
+              "text": "Sahil feels only partially heard, and the group bond doesn't fully form."
+            }
+          ],
+          "rp": 0,
+          "rollbackTo": "MA"
+        },
+        "MC": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665050/EP2_S6_MC_akw8rh.jpg",
+          "sceneTitle": "Structured Empathy",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "What scared you the most? What made you come out of that situation? Who were you thinking about at that time?"
+            },
+            {
+              "type": "narration",
+              "text": "The boys share deeper truths — fear turning into responsibility, family as motivation, survival instinct under stress. Aarav listens and validates without judgment."
+            }
+          ],
+          "rp": 15,
+          "next": "GOOD"
+        },
+        "GOOD": {
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783665045/EP2_S6_GOOD_imlvdg.jpg",
+          "dialogue": [
+            {
+              "type": "speech",
+              "character": "Aarav",
+              "text": "Yes. I was completely scared when the water hit our front door. I froze for a moment. Then I moved because my mother was upstairs."
+            },
+            {
+              "type": "narration",
+              "text": "This unlocks mutual honesty — Sahil and the others share hiding under beds, calling family repeatedly, fear of separation."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav doesn't position himself as braver, but as equal, and extends an invitation: 'When we go back tomorrow, you should come with me.' Sahil agrees."
+            }
+          ],
+          "nextScene": "CONCLUSION"
+        }
+      }
+    },
+    {
+      "id": "CONCLUSION",
+      "sceneTitle": "Morning After",
+      "type": "conclusion",
+      "conclusionType": "score_based",
+      "nodes": {
+        "INTRO": {
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "6:30 AM, two days later. Shivaji Colony is no longer underwater — silt lines mark every wall, doors hang unevenly, the mango tree in Kaka's courtyard carries new leaves as if nothing happened and everything did."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav has become part of three systems at once: a community responder inside the shelter, a bridge between officials and residents, and a learner of Kaka's local knowledge. He is no longer just someone being protected — he participates in protection."
+            }
+          ]
+        },
+        "BAD_ENDING": {
+          "title": "The Observer",
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664993/EP2_FINAL_BAD_neigxa.jpg",
+          "triggerCondition": "low_cumulative_score",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav returns home and slowly distances himself from what happened. He calls the flood 'crazy' and 'unforgettable' but avoids deeper involvement — Kaka's knowledge stays unorganised in his phone, and the shelter boys become just people he knew during the flood."
+            },
+            {
+              "type": "narration",
+              "text": "The system returns to normal. So does he. The experience becomes memory, not transformation."
+            }
+          ]
+        },
+        "MEDIUM_ENDING": {
+          "title": "The Informed Student",
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664996/EP2_FINAL_MEDIUM_sh8viw.jpg",
+          "triggerCondition": "mixed_cumulative_score",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav keeps notes, talks about the flood in school projects, and remembers Kaka's lessons. He understands systems better now — alerts, coordination, response chains — but stays on the edge of action."
+            },
+            {
+              "type": "narration",
+              "text": "He supports when asked and helps when present, but he doesn't initiate. He becomes someone who understands disasters, but doesn't shape preparedness."
+            }
+          ]
+        },
+        "GOOD_ENDING": {
+          "title": "The Bridge",
+          "image": "https://res.cloudinary.com/dgon54zpl/image/upload/v1783664993/EP2_FINAL_GOOD_fodcgf.jpg",
+          "triggerCondition": "high_cumulative_score",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Aarav doesn't forget. He organises everything he's learned — Kaka's flood signs, Meera ma'am's shelter coordination lessons, real emergency case handling, Sahil's peer experiences, and his father's system-level insight — into a system of understanding, not just a story."
+            },
+            {
+              "type": "narration",
+              "text": "He returns to Kaka: 'Before monsoon... can we talk to the whole lane?' Kaka nods."
+            },
+            {
+              "type": "narration",
+              "text": "A small gathering forms in the lane — no banners, no authority, just elders, teenagers, and families. Aarav stands slightly forward, not as leader, but as connector. A community preparing itself, not because someone told them to, but because they remember what forgetting cost."
+            }
+          ]
+        },
+        "FINAL_MESSAGE": {
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "Disasters do not only test systems. They reveal who sees clearly under pressure, who connects people instead of isolating them, who turns experience into knowledge, and who chooses to carry it forward."
+            },
+            {
+              "type": "narration",
+              "text": "Aarav does not become a hero. He becomes something more realistic — someone who carries it forward."
+            }
+          ],
+          "episodeComplete": true,
+          "unlocks": "earthquake_episode_1"
+        }
+      }
+    }
+  ]
+}
